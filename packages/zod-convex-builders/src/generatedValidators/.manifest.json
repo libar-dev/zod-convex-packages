@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "config": {
+    "input": [
+      "src/schemas"
+    ],
+    "output": "src/generatedValidators",
+    "preserveDirectoryStructure": true
+  },
+  "files": [
+    {
+      "sourceFile": "src/schemas/example.ts",
+      "outputFile": "example.ts",
+      "schemas": [
+        "exampleArgs",
+        "exampleReturn"
+      ]
+    }
+  ]
+}

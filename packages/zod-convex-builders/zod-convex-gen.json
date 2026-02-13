@@ -1,0 +1,6 @@
+{
+  "input": ["src/schemas"],
+  "output": "src/generatedValidators",
+  "schemaPattern": "*Schema",
+  "preserveDirectoryStructure": true
+}

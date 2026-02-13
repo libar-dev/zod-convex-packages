@@ -1,0 +1,73 @@
+{
+  "name": "@libar-dev/zod-convex-tables",
+  "version": "0.1.0",
+  "description": "Table and schema utilities for Convex with Zod v4",
+  "type": "module",
+  "sideEffects": false,
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist *.tsbuildinfo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --max-warnings=0",
+    "lint:fix": "eslint src --fix"
+  },
+  "keywords": [
+    "zod",
+    "convex",
+    "tables",
+    "schema",
+    "utilities",
+    "type-safety",
+    "typescript",
+    "database"
+  ],
+  "author": "Libar AI",
+  "license": "MIT",
+  "peerDependencies": {
+    "convex": ">=1.30.0 <2.0.0",
+    "convex-helpers": ">=0.1.111",
+    "zod": "^4.1.0"
+  },
+  "dependencies": {
+    "@libar-dev/zod-convex-core": "workspace:*",
+    "@libar-dev/zod-convex-ids": "workspace:*"
+  },
+  "devDependencies": {
+    "@libar-dev/eslint-plugin-directives": "^0.2.0",
+    "@types/node": "20.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "convex-helpers": "^0.1.111",
+    "eslint": "^9",
+    "typescript": "~5.5.4",
+    "vitest": "3.2.4"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/libar-dev/zod-convex-packages.git",
+    "directory": "packages/zod-convex-tables"
+  },
+  "bugs": {
+    "url": "https://github.com/libar-dev/zod-convex-packages/issues"
+  },
+  "homepage": "https://github.com/libar-dev/zod-convex-packages/tree/main/packages/zod-convex-tables#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

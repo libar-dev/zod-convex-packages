@@ -1,0 +1,18 @@
+# Source files (dist is published)
+src/
+__tests__/
+
+# Development config
+tsconfig.json
+vitest.config.ts
+eslint.config.mjs
+test-tsx-api.mjs
+
+# Build artifacts
+*.tsbuildinfo
+.DS_Store
+
+# Docs excluded from npm package (README.md + LICENSE ship via files field)
+CONTRIBUTING.md
+SECURITY.md
+CHANGELOG.md

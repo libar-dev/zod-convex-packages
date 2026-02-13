@@ -1,0 +1,81 @@
+{
+  "name": "@libar-dev/zod-convex-gen",
+  "version": "0.1.0",
+  "description": "Build-time Zod to Convex validator generator for eliminating runtime bundle size",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "zod-convex-gen": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "postbuild": "chmod +x dist/cli.js",
+    "clean": "rm -rf dist *.tsbuildinfo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "tsx src/cli.ts",
+    "lint": "eslint src --max-warnings=0",
+    "lint:fix": "eslint src --fix"
+  },
+  "keywords": [
+    "zod",
+    "convex",
+    "codegen",
+    "build-time",
+    "validators",
+    "generator",
+    "cli",
+    "typescript",
+    "zero-runtime"
+  ],
+  "author": "Libar AI",
+  "license": "MIT",
+  "dependencies": {
+    "@libar-dev/zod-convex-core": "workspace:*",
+    "chokidar": "^3.5.3",
+    "commander": "^11.0.0",
+    "prettier": "^3.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "~5.5.4",
+    "zod": "^4.1.0"
+  },
+  "peerDependencies": {
+    "convex": ">=1.30.0 <2.0.0"
+  },
+  "devDependencies": {
+    "@libar-dev/eslint-plugin-directives": "^0.2.0",
+    "@swc/core": "^1.15.10",
+    "@types/node": "20.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "esbuild": "^0.27.2",
+    "eslint": "^9",
+    "ts-node": "^10.9.2",
+    "vitest": "3.2.4"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/libar-dev/zod-convex-packages.git",
+    "directory": "packages/zod-convex-gen"
+  },
+  "bugs": {
+    "url": "https://github.com/libar-dev/zod-convex-packages/issues"
+  },
+  "homepage": "https://github.com/libar-dev/zod-convex-packages/tree/main/packages/zod-convex-gen#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

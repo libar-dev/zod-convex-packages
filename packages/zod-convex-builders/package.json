@@ -1,0 +1,100 @@
+{
+  "name": "@libar-dev/zod-convex-builders",
+  "version": "0.1.0",
+  "description": "Authentication-aware function builders for Convex with Zod v4",
+  "type": "module",
+  "sideEffects": false,
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./authWrappers": {
+      "types": "./dist/authWrappers.d.ts",
+      "import": "./dist/authWrappers.js"
+    },
+    "./custom": {
+      "types": "./dist/custom.d.ts",
+      "import": "./dist/custom.js"
+    },
+    "./internalAuth": {
+      "types": "./dist/internalAuth.d.ts",
+      "import": "./dist/internalAuth.js"
+    },
+    "./internalAuthGeneric": {
+      "types": "./dist/internalAuthGeneric.d.ts",
+      "import": "./dist/internalAuthGeneric.js"
+    },
+    "./internalCustom": {
+      "types": "./dist/internalCustom.d.ts",
+      "import": "./dist/internalCustom.js"
+    },
+    "./wrappers": {
+      "types": "./dist/wrappers.d.ts",
+      "import": "./dist/wrappers.js"
+    },
+    "./testUtils": {
+      "types": "./dist/testUtils.d.ts",
+      "import": "./dist/testUtils.js"
+    }
+  },
+  "scripts": {
+    "generate:validators": "zod-convex-gen",
+    "prebuild": "npm run generate:validators",
+    "build": "tsc",
+    "clean": "rm -rf dist *.tsbuildinfo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src --max-warnings=0",
+    "lint:fix": "eslint src --fix"
+  },
+  "keywords": [
+    "zod",
+    "convex",
+    "validators",
+    "authentication",
+    "builders",
+    "libar"
+  ],
+  "author": "Libar AI",
+  "license": "MIT",
+  "peerDependencies": {
+    "convex": ">=1.30.0 <2.0.0",
+    "zod": "^4.1.0"
+  },
+  "dependencies": {
+    "@libar-dev/zod-convex-codecs": "workspace:*",
+    "@libar-dev/zod-convex-core": "workspace:*"
+  },
+  "devDependencies": {
+    "@libar-dev/eslint-plugin-directives": "^0.2.0",
+    "@libar-dev/zod-convex-gen": "workspace:*",
+    "@libar-dev/zod-convex-tables": "workspace:*",
+    "@types/node": "20.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "eslint": "^9",
+    "typescript": "~5.5.4",
+    "vitest": "3.2.4"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/libar-dev/zod-convex-packages.git",
+    "directory": "packages/zod-convex-builders"
+  },
+  "bugs": {
+    "url": "https://github.com/libar-dev/zod-convex-packages/issues"
+  },
+  "homepage": "https://github.com/libar-dev/zod-convex-packages/tree/main/packages/zod-convex-builders#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

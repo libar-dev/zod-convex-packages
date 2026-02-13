@@ -1,0 +1,75 @@
+{
+  "name": "@libar-dev/eslint-plugin-zod-convex",
+  "version": "0.1.0",
+  "description": "ESLint rules for zod-convex hybrid validation patterns",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./configs/recommended": {
+      "types": "./dist/configs/recommended.d.ts",
+      "import": "./dist/configs/recommended.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist *.tsbuildinfo",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --max-warnings=0",
+    "lint:fix": "eslint src --fix"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "zod",
+    "convex",
+    "validation",
+    "typescript",
+    "hybrid-validation"
+  ],
+  "author": "Libar AI",
+  "license": "MIT",
+  "peerDependencies": {
+    "eslint": "^8.0.0 || ^9.0.0",
+    "@typescript-eslint/parser": "^8.49.0"
+  },
+  "dependencies": {
+    "@typescript-eslint/utils": "^8.49.0"
+  },
+  "devDependencies": {
+    "@libar-dev/eslint-plugin-directives": "^0.2.0",
+    "@typescript-eslint/eslint-plugin": "^8.49.0",
+    "@typescript-eslint/parser": "^8.49.0",
+    "@typescript-eslint/rule-tester": "^8.49.0",
+    "@typescript-eslint/tsconfig-utils": "^8.49.0",
+    "@typescript-eslint/types": "^8.49.0",
+    "eslint": "^9",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/libar-dev/zod-convex-packages.git",
+    "directory": "packages/eslint-plugin-zod-convex"
+  },
+  "bugs": {
+    "url": "https://github.com/libar-dev/zod-convex-packages/issues"
+  },
+  "homepage": "https://github.com/libar-dev/zod-convex-packages/tree/main/packages/eslint-plugin-zod-convex#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

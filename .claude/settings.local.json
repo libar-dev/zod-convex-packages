@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/darkomijic/dev-projects/libar-dev-packages show:*)",
+      "Bash(sort:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-core lint:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-builders lint:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-core typecheck:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-core build:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-codecs typecheck:*)",
+      "Bash(git mv:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-ids clean:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-ids build:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-ids test)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-ids typecheck:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-ids lint:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-core test:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-tables build:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-codecs build:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-codecs test:*)",
+      "Bash(git -C /Users/darkomijic/dev-projects/libar-dev-packages status)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-gen build:*)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-builders test)",
+      "Bash(pnpm --filter @libar-dev/zod-convex-builders build:*)",
+      "Bash(pnpm --filter @libar-dev/eslint-plugin-zod-convex build:*)",
+      "Bash(pnpm --filter @libar-dev/eslint-plugin-zod-convex test)",
+      "Bash(pnpm --filter @libar-dev/eslint-plugin-zod-convex typecheck:*)",
+      "Bash(git -C /Users/darkomijic/dev-projects/libar-dev-packages branch:*)"
+    ]
+  }
+}

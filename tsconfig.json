@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "./packages/zod-convex-ids" },
+    { "path": "./packages/zod-convex-core" },
+    { "path": "./packages/zod-convex-tables" },
+    { "path": "./packages/zod-convex-codecs" },
+    { "path": "./packages/zod-convex-gen" },
+    { "path": "./packages/zod-convex-builders" },
+    { "path": "./packages/eslint-plugin-zod-convex" }
+  ]
+}
